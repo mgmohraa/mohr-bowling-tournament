@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>Mohr Bowling Tournament</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+
+    <!-- HERO -->
+    <header class="hero">
+
+        <div class="hero-ball">
+            🎳
+        </div>
+
+        <h1>Mohr Bowling Tournament</h1>
+
+        <p class="hero-location">
+            <i class="fa-solid fa-location-dot"></i>
+            Sac City Bowling Alley
+        </p>
+
+        <div class="hero-info">
+
+            <div class="hero-card">
+                <i class="fa-solid fa-calendar-days"></i>
+                <h3>July 25th, 2026</h3>
+            </div>
+
+            <div class="hero-card">
+                <i class="fa-solid fa-clock"></i>
+                <h3>11:30 AM Start</h3>
+            </div>
+
+            <div class="hero-card">
+                <i class="fa-solid fa-users"></i>
+                <h3>6 Teams</h3>
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- WINNERS BRACKET -->
+        <section class="section">
+
+            <h2 class="section-title winners-title">
+                Winners Bracket
+            </h2>
+
+            <div class="bracket-scroll">
+
+                <div class="bracket">
+
+                    <!-- ROUND 1 -->
+                    <div class="round">
+
+                        <h3>Round 1</h3>
+
+                        <div class="match-card">
+                            <div class="match-name">Match 1</div>
+
+                            <div class="team-box">
+                                <input type="text" placeholder="Team 1">
+                            </div>
+
+                            <div class="team-box">
+                                <input type="text" placeholder="Team 2">
+                            </div>
+                        </div>
+
+                        <div class="match-card">
+                            <div class="match-name">Match 2</div>
+
+                            <div class="team-box">
+                                <input type="text" placeholder="Team 3">
+                            </div>
+
+                            <div class="team-box">
+                                <input type="text" placeholder="Team 4">
+                            </div>
+                        </div>
+
+                        <div class="match-card">
+                            <div class="match-name">Match 3</div>
+
+                            <div class="team-box">
+                                <input type="text" placeholder="Team 5">
+                            </div>
+
+                            <div class="team-box bye">
+                                <span>BYE</span>
+                            </div>
+                        </div>
+
+                        <div class="match-card">
+                            <div class="match-name">Match 4</div>
+
+                            <div class="team-box">
+                                <input type="text" placeholder="Team 6">
+                            </div>
+
+                            <div class="team-box bye">
+                                <span>BYE</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- SEMI FINALS -->
+                    <div class="round center-round">
+
+                        <h3>Semi Finals</h3>
+
+                        <div class="match-card semi-card">
+
+                            <div class="match-name">
+                                Match 5
+                            </div>
+
+                            <div class="team-box winner">
+                                <input
+                                    type="text"
+                                    placeholder="Winner Match 1"
+                                >
+                            </div>
+
+                            <div class="team-box winner">
+                                <input
+                                    type="text"
+                                    placeholder="Winner Match 2"
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="match-card semi-card">
+
+                            <div class="match-name">
+                                Match 6
+                            </div>
+
+                            <div class="team-box winner">
+                                <input
+                                    type="text"
+                                    placeholder="Winner Match 3"
+                                >
+                            </div>
+
+                            <div class="team-box winner">
+                                <input
+                                    type="text"
+                                    placeholder="Winner Match 4"
+                                >
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- FINALS -->
+                    <div class="round finals-round">
+
+                        <h3>Championship</h3>
+
+                        <div class="match-card finals-card">
+
+                            <div class="match-name">
+                                Match 7
+                            </div>
+
+                            <div class="team-box finalist">
+                                <input
+                                    type="text"
+                                    placeholder="Finalist 1"
+                                >
+                            </div>
+
+                            <div class="team-box finalist">
+                                <input
+                                    type="text"
+                                    placeholder="Finalist 2"
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="champion-box">
+
+                            <i class="fa-solid fa-trophy"></i>
+
+                            <h2>Champion</h2>
+
+                            <input
+                                type="text"
+                                placeholder="Tournament Champion"
+                            />
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- LOSERS BRACKET -->
+        <section class="section">
+
+            <h2 class="section-title loser-title">
+                Losers Bracket
+            </h2>
+
+            <div class="bracket-scroll">
+
+                <div class="bracket loser-bracket">
+
+                    <!-- LOSERS ROUND -->
+                    <div class="round">
+
+                        <h3>Elimination Round</h3>
+
+                        <div class="match-card">
+
+                            <div class="match-name">
+                                Loser Match 1
+                            </div>
+
+                            <div class="team-box loser">
+                                <input
+                                    type="text"
+                                    placeholder="Loser Match 1"
+                                >
+                            </div>
+
+                            <div class="team-box loser">
+                                <input
+                                    type="text"
+                                    placeholder="Loser Match 2"
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="match-card">
+
+                            <div class="match-name">
+                                Loser Match 2
+                            </div>
+
+                            <div class="team-box loser">
+                                <input
+                                    type="text"
+                                    placeholder="Loser Match 3"
+                                >
+                            </div>
+
+                            <div class="team-box loser">
+                                <input
+                                    type="text"
+                                    placeholder="Loser Match 4"
+                                >
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- LOSER FINAL -->
+                    <div class="round center-round">
+
+                        <h3>Loser Final</h3>
+
+                        <div class="match-card loser-final-card">
+
+                            <div class="match-name">
+                                Loser Final
+                            </div>
+
+                            <div class="team-box loser-final">
+                                <input
+                                    type="text"
+                                    placeholder="Winner Loser Match 1"
+                                >
+                            </div>
+
+                            <div class="team-box loser-final">
+                                <input
+                                    type="text"
+                                    placeholder="Winner Loser Match 2"
+                                >
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FINAL RANKINGS -->
+        <section class="section">
+
+            <h2 class="section-title ranking-title">
+                Final Tournament Rankings
+            </h2>
+
+            <div class="ranking-grid">
+
+                <div class="ranking-card gold">
+                    <h3>🥇 1st Place Winner</h3>
+                    <input type="text" placeholder="Champion Team">
+                </div>
+
+                <div class="ranking-card silver">
+                    <h3>🥈 2nd Place</h3>
+                    <input type="text" placeholder="Runner Up">
+                </div>
+
+                <div class="ranking-card bronze">
+                    <h3>🥉 3rd Place</h3>
+                    <input type="text" placeholder="3rd Place Team">
+                </div>
+
+                <div class="ranking-card">
+                    <h3>4th Place</h3>
+                    <input type="text" placeholder="4th Place Team">
+                </div>
+
+                <div class="ranking-card">
+                    <h3>5th Place</h3>
+                    <input type="text" placeholder="5th Place Team">
+                </div>
+
+                <div class="ranking-card">
+                    <h3>6th Place</h3>
+                    <input type="text" placeholder="Last Place Team">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TEAM ROSTERS -->
+        <section class="section">
+
+            <h2 class="section-title roster-title">
+                Team Rosters
+            </h2>
+
+            <div class="roster-grid">
+
+                <div class="roster-card">
+                    <h3>Team 1</h3>
+
+                    <textarea
+                        placeholder="Player 1&#10;Player 2&#10;Player 3&#10;Player 4&#10;Player 5"
+                    ></textarea>
+                </div>
+
+                <div class="roster-card">
+                    <h3>Team 2</h3>
+
+                    <textarea
+                        placeholder="Player 1&#10;Player 2&#10;Player 3&#10;Player 4&#10;Player 5"
+                    ></textarea>
+                </div>
+
+                <div class="roster-card">
+                    <h3>Team 3</h3>
+
+                    <textarea
+                        placeholder="Player 1&#10;Player 2&#10;Player 3&#10;Player 4&#10;Player 5"
+                    ></textarea>
+                </div>
+
+                <div class="roster-card">
+                    <h3>Team 4</h3>
+
+                    <textarea
+                        placeholder="Player 1&#10;Player 2&#10;Player 3&#10;Player 4&#10;Player 5"
+                    ></textarea>
+                </div>
+
+                <div class="roster-card">
+                    <h3>Team 5</h3>
+
+                    <textarea
+                        placeholder="Player 1&#10;Player 2&#10;Player 3&#10;Player 4&#10;Player 5"
+                    ></textarea>
+                </div>
+
+                <div class="roster-card">
+                    <h3>Team 6</h3>
+
+                    <textarea
+                        placeholder="Player 1&#10;Player 2&#10;Player 3&#10;Player 4&#10;Player 5"
+                    ></textarea>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            Mohr Bowling Tournament • Sac City Bowling Alley • July 25th 2026
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
